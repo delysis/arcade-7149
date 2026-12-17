@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#0c1030"><title>Gospel Blast!</title>
+<style>body{background:#0c1030;color:#ffe693;margin:0}#lock{height:100dvh;display:grid;place-items:center;font:56px sans-serif}</style>
+</head><body><div id="lock">✦</div>
+<script>
+(async()=>{
+ try{
+  let k=location.hash.slice(1).replaceAll('-','+').replaceAll('_','/');
+  const key=await crypto.subtle.importKey('raw',Uint8Array.from(atob(k),c=>c.charCodeAt(0)),'AES-GCM',false,['decrypt']);
+  const b=await (await fetch('./cart.bin',{cache:'no-cache'})).arrayBuffer();
+  const code=await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},key,b.slice(12));
+  const script=document.createElement('script');script.textContent=new TextDecoder().decode(code);document.body.append(script);script.remove();
+ }catch(e){document.querySelector('#lock').textContent=e instanceof TypeError?'↻':'🔒'}
+})();
+</script></body></html>
