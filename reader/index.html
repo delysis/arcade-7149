@@ -1,51 +1,19 @@
 <!doctype html>
 <html lang="en">
-<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#103244">
-<meta name="robots" content="noindex,nofollow">
-<title>Book Buccaneers</title>
-<link rel="stylesheet" href="reader.css">
-</head>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060b12">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Afterburn / Flight Deck</title>
+<link rel="stylesheet" href="deck.css">
 <body>
-<header><div class="top">
- <button id="brand" title="Library" aria-label="Library"></button>
- <div id="bookBar" hidden><button data-icon="back" id="back" title="Library"></button><button id="book" title="Chapters"></button></div>
- <div class="currency">
- <div class="purse"><span class="coin"></span><strong id="gold">0</strong><span id="award"></span></div>
- <button id="play" title="Arcade"><span id="pad"></span><span id="tickets"></span></button>
- <button id="settings" data-icon="sliders" title="Settings"></button>
- </div>
-</div></header>
-<main id="shelf">
- <div class="toolbar">
-  <div id="tabs">
-   <button data-filter="all" class="on">Library</button>
-   <button data-filter="open" data-icon="bookmark" title="Started"></button>
-   <button data-filter="done" data-icon="medal" title="Finished"></button>
-  </div>
-  <label id="searchbar"><span id="glass"></span><input id="search" type="search" placeholder="Search" aria-label="Find a book" autocomplete="off" spellcheck="false"></label>
- </div>
- <div id="cards"></div>
-</main>
-<main id="reader" hidden>
- <section class="bookpage">
-  <div class="ribbon"><button id="toc" title="Chapters"></button><div class="track"><div id="distance"></div></div><span id="pages"></span></div>
-  <div id="window"><div id="text"></div></div>
-  <div id="confetti"></div>
- </section>
- <div class="dock">
-  <button id="help" title="Hear this word"></button>
-  <div class="goals"><div id="streak"></div><div id="goal"></div></div>
-  <button id="mic" title="Microphone"></button>
- </div>
-</main>
-<dialog id="popup"><div id="dialogBody"></div></dialog>
-<script src="books/catalog.js"></script>
-<script src="art.js"></script>
-<script src="speech.js"></script>
-<script src="reader.js"></script>
-<script src="games.js"></script>
-</body>
-</html>
+<main id="screen"></main>
+<dialog id="sheet"></dialog>
+<script src="icons.js"></script>
+<script src="saga.js"></script>
+<script src="parts.js"></script>
+<script src="voice.js"></script>
+<script src="course.js"></script>
+<script src="arcade.js"></script>
+<script src="deck.js"></script>
+</body></html>
