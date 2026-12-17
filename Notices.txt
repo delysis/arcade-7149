@@ -539,3 +539,11 @@ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
 THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Streaming speech model and library
+vosk-model-small-en-us-0.15, Copyright 2020 Alpha Cephei Inc
+https://alphacephei.com/vosk/models
+Repacked for the web with modified decoder chunk length, active hypotheses and endpoint timing.
+vosk-browser 0.0.8 by Ciaran O'Reilly
+https://github.com/ccoreilly/vosk-browser
+Both under the Apache License 2.0 reproduced above.
